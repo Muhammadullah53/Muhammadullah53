@@ -13,6 +13,11 @@ I build business applications for banks, government agencies and energy companie
 
 ## Selected work
 
+![Four project areas: banking applications, SharePoint portals and documents, workflow automation, and reporting and integration.](./selected-work.svg)
+
+<details>
+<summary><strong>View project descriptions and technologies</strong></summary>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -55,6 +60,8 @@ Developed Power BI dashboards and connected SharePoint to business systems throu
 </td>
 </tr>
 </table>
+
+</details>
 
 ## Architecture
 
