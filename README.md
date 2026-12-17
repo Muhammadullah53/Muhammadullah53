@@ -6,7 +6,8 @@
   <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
   <a href="#architecture">Architecture</a> &nbsp; · &nbsp;
   <a href="#advanced-tools">Tools</a> &nbsp; · &nbsp;
-  <a href="#microsoft-certifications">Credentials</a>
+  <a href="#microsoft-certifications">Credentials</a> &nbsp; · &nbsp;
+  <a href="#languages">Languages</a>
 </p>
 
 I build business applications for banks, government agencies and energy companies across Oman and the Gulf. My focus is on the handoffs between teams, from the first request to the final decision.
@@ -33,6 +34,20 @@ For this example, assume a **24-hour elapsed-time target** with no pauses. At 15
 **What a manager sees** · One open case in the current team’s queue, plus a timeline of how long each team held it. A separate report can group complaints by the team that received them.
 
 *Illustrative case with fictional data. A working-hours target would also need a service calendar, time zone and holiday rules.*
+
+#### What happens when two events arrive at once?
+
+At 08:59 on Tuesday an agent closes C-104 while the escalation worker is checking the queue. A read followed by an unconditional write can send an unnecessary alert.
+
+| Event | Condition for accepting it | Evidence to retain |
+| --- | --- | --- |
+| Assign a case | The case is open and the submitted row version still matches. | Previous team, new team, reason and event ID |
+| Queue an escalation | The deadline has passed, the case is open and no reminder exists for this deadline. | Unique reminder key, due time and case version |
+| Close the case | The worker has permission and supplies a resolution. | Resolution, closing team and timestamp |
+
+**Implementation sketch** · Put the state change and its history entry in the same transaction. Write pending notifications to an outbox table. A separate worker claims each pending item, rechecks the case and skips it if the case has closed. Pass the reminder key to a delivery service that supports duplicate detection.
+
+**Recovery test** · Stop the worker just after delivery but before it records success. On restart, reconcile the existing delivery reference before retrying. A unique database row alone cannot guarantee that an external email is sent only once.
 
 </details>
 
@@ -64,6 +79,19 @@ Three sample designs for document publishing, procurement and employee self-serv
 | Reviewer approves the unchanged current draft | The flow records the reviewer, decision and published version before notifying readers. |
 
 [Microsoft Learn · SharePoint document approval](https://learn.microsoft.com/en-us/sharepoint/dev/business-apps/power-automate/guidance/require-doc-approval)
+
+#### Separate editorial state from reader access
+
+| Actor | Published policy | Draft under review | Approval action |
+| --- | --- | --- | --- |
+| Employee | Read | Hidden | None |
+| Assigned author | Read | Edit own draft | Submit |
+| Designated reviewer | Read | Read submitted version | Approve or return |
+| Publishing process | Read | Compare submitted version | Apply the recorded decision |
+
+This is the intended access model. Test it with separate accounts and direct file URLs. If policy requires independent review, check that the author and approver differ before recording an approval.
+
+**Diagnostic example** · Record `DocumentID`, `SubmittedVersion`, `ObservedVersion`, `ApprovalID`, `Decision` and `RecordedAtUtc`. A stale response becomes a visible **Superseded** event. A transient connector failure remains **Pending** for reconciliation. Those two outcomes need different recovery actions.
 
 </details>
 
@@ -123,6 +151,21 @@ SUMX (
 
 **Boundary condition** · Parallel reviews can overlap. For elapsed time, merge overlapping intervals before summing. A simple sum measures combined reviewer time.
 
+#### Parallel reviews change the calculation
+
+**[Open the runnable SQL example](./review-intervals.sql)** · The file creates synthetic rows within a single query and includes expected results. Tested with SQLite.
+
+| Request | Review effort | Time under review | Gap | What the test catches |
+| --- | ---: | ---: | ---: | --- |
+| PR-042 | 360 min | 360 min | 180 min | Sequential reviews with two revisions |
+| PR-043 | 330 min | 240 min | 0 min | Overlapping and nested reviews |
+| PR-044 | 120 min | 120 min | 0 min | Adjacent reviews, one open record and one reversed interval |
+| PR-045 | — | — | — | An open request with no completed reviews |
+
+**Why a running maximum matters** · Suppose three reviews run from 09:00–12:00, 09:30–10:00 and 11:00–13:00. Looking only at the preceding row creates a fictitious gap at 10:00. The furthest end time already reached is 12:00, so the third review adds only 60 minutes of coverage.
+
+Keep open and invalid counts visible. Use gaps to identify time outside completed reviews. Attribute a gap to someone only when the event log identifies the owner.
+
 </details>
 
 ### 03 · Copilot Studio request assistant
@@ -162,6 +205,20 @@ Use a connector authenticated as the person asking the question. The API validat
 
 [Microsoft Learn · Copilot Studio tool authentication](https://learn.microsoft.com/microsoft-copilot-studio/configure-enduser-authentication)
 
+#### Decide whether to retry, stop or hand off
+
+| API outcome | Agent behavior | Operational signal |
+| --- | --- | --- |
+| Success | Present the permitted fields and the time of the lookup. | Response time and correlation ID |
+| Session expired | Ask the caller to sign in again. | Authentication failure count |
+| Access denied or unknown record | Give the same user-facing response for both. | Distinct reason codes in restricted logs |
+| Throttled | Respect the server’s retry delay when it fits the conversation timeout. | Retry count and delay |
+| Service unavailable | Stop after the retry budget and offer a support reference. | Dependency failure and correlation ID |
+
+**Acceptance test** · Start a conversation as the requester, revoke access, then ask the same question again. Recheck permissions on the second lookup. A previously successful response must never serve as an authorization decision.
+
+**AI boundary** · Keep permissions, status and action selection in application logic. A language model can summarize permitted text, but a summary cannot grant access or change a record.
+
 </details>
 
 ## Advanced tools
@@ -191,11 +248,32 @@ Use a connector authenticated as the person asking the question. The API validat
 
 **Additional experience** · SharePoint Server 2013–2019, Nintex workflows, ASP.NET MVC, JavaScript and SharePoint migrations.
 
+#### Migration rehearsal and release decisions
+
+Consider a SharePoint Server workflow moving from Nintex to Power Automate. The difficult part is preserving in-flight decisions while the new process starts.
+
+| Stage | Evidence required | Stop condition |
+| --- | --- | --- |
+| Inventory | Source IDs, workflow owners, open tasks, permissions and dependencies | An active workflow has no accountable owner. |
+| Rehearsal | Source-to-target ID map, attachment counts, sample file checksums and role tests | A restricted file can be opened by an unrelated user. |
+| Cutover | A record of which engine owns each open task and the last synchronized change | Both engines can notify an approver for the same task. |
+| Recovery | A tested way to pause new processing and reconcile writes made after cutover | The team cannot identify which decisions would be lost. |
+
+**Rollback rule** · Keep the original system readable during reconciliation. If users have already approved items in the new system, preserve those decisions and resolve conflicts before reopening the old workflow.
+
 </details>
 
 ## Microsoft certifications
 
+**Certification history** · These three credentials were earned in 2024 and expired in 2025. Select a title below to open my individual Microsoft Learn record.
+
 ![Microsoft certifications earned in 2024: Power Platform Solution Architect Expert, Power Platform Developer Associate, and Power BI Data Analyst Associate.](./certifications.svg)
+
+| Microsoft Learn credential record | Earned | Expired |
+| --- | --- | --- |
+| [Power Platform Solution Architect Expert](https://learn.microsoft.com/en-us/users/muhammadullah-7163/credentials/497efc8441cc5863) | March 8, 2024 | March 9, 2025 |
+| [Power Platform Developer Associate](https://learn.microsoft.com/en-us/users/muhammadullah-7163/credentials/d33fda9f8ee1d906) | February 16, 2024 | February 17, 2025 |
+| [Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/users/muhammadullah-7163/credentials/fa99cef389a9521e) | January 26, 2024 | January 27, 2025 |
 
 <details>
 <summary><strong>🎓  Applied skills · See three deliverables for one client brief</strong></summary>
@@ -210,8 +288,20 @@ Use a connector authenticated as the person asking the question. The API validat
 | [Power Platform Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/) | What happens if a flow retries after the purchase was already created? | An API contract with a unique submission key and a test that proves a retry returns the original purchase ID. |
 | [Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/) | Are delays caused by review queues or repeated revisions? | A measure definition sheet with sample rows, expected totals and tests for open requests. |
 
-**Credential references** · The links open Microsoft Learn’s descriptions of the certifications. The badges above show the year earned.
+**Reference guide** · The links in this table describe the Microsoft certification programs. My individual records are linked above.
+
+#### How the disciplines fit together
+
+| Decision | Implementation detail | Acceptance criterion |
+| --- | --- | --- |
+| Separate supplier ownership from purchasing | The ERP owns the supplier ID. Dataverse stores a reference and the approved quotation version. | A supplier name change leaves the historical approval traceable. |
+| Handle a repeated submission | Save a unique submission key and a fingerprint of the request. A retry with the same content returns the original ID. | A reused key with different content is rejected for review. |
+| Report approval performance | Keep the purchase, revision and individual review at separate levels of detail. | Adding a parallel reviewer increases effort without inflating the purchase count. |
+
+**Areas assessed by Microsoft** · The architecture credential covers requirements, solution design and implementation. The development credential covers technical design, app extensions and integrations. The analytics credential covers data preparation, modeling, visualization and Power BI security.
 
 </details>
 
-**Languages** &nbsp; English, Pashto and Urdu (fluent) · Arabic (basic)
+## Languages
+
+![English, Pashto and Urdu — fluent. Arabic — basic.](./languages.svg)
