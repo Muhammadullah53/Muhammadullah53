@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<title>Spoken languages — fluent English, Pashto and Urdu, basic Arabic</title>
+<rect width="1200" height="320" rx="24" fill="#0B182E"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<g transform="translate(159,18)">
+<rect x="-141" width="282" height="284" rx="18" fill="#132743" stroke="#304965" stroke-width="2"/>
+<circle cy="61" r="39" fill="#64EAD5" fill-opacity=".1"/>
+<g transform="translate(0 61)" fill="none" stroke="#64EAD5" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-25-17H25V13H-4L-17 24V13H-25ZM-14-6H14M-14 3H6"/></g>
+<text y="148" fill="#F2F7FF" font-size="40" font-weight="700">English</text>
+<text y="192" fill="#BCD3EA" font-size="28" >English</text>
+<rect x="-80" y="218" width="160" height="47" rx="23.5" fill="#64EAD5" fill-opacity=".11" stroke="#64EAD5" stroke-opacity=".45"/>
+<text y="251" fill="#64EAD5" font-size="28" font-weight="600">Fluent</text>
+</g>
+<g transform="translate(453,18)">
+<rect x="-141" width="282" height="284" rx="18" fill="#132743" stroke="#304965" stroke-width="2"/>
+<circle cy="61" r="39" fill="#C1A4FF" fill-opacity=".1"/>
+<g transform="translate(0 61)" fill="none" stroke="#C1A4FF" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-24-3v6M-12-14v28M0-23v46M12-10v20M24-5v10" stroke-width="6"/></g>
+<text y="148" fill="#F2F7FF" font-size="40" font-weight="700">Pashto</text>
+<text y="192" fill="#BCD3EA" font-size="34" direction="rtl" lang="ps">پښتو</text>
+<rect x="-80" y="218" width="160" height="47" rx="23.5" fill="#C1A4FF" fill-opacity=".11" stroke="#C1A4FF" stroke-opacity=".45"/>
+<text y="251" fill="#C1A4FF" font-size="28" font-weight="600">Fluent</text>
+</g>
+<g transform="translate(747,18)">
+<rect x="-141" width="282" height="284" rx="18" fill="#132743" stroke="#304965" stroke-width="2"/>
+<circle cy="61" r="39" fill="#78C8FF" fill-opacity=".1"/>
+<g transform="translate(0 61)" fill="none" stroke="#78C8FF" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-25-19H11V4H-7L-17 13V4H-25ZM17-7H25V14H19V23L7 14H-2M-16-8H2"/></g>
+<text y="148" fill="#F2F7FF" font-size="40" font-weight="700">Urdu</text>
+<text y="192" fill="#BCD3EA" font-size="34" direction="rtl" lang="ur">اردو</text>
+<rect x="-80" y="218" width="160" height="47" rx="23.5" fill="#78C8FF" fill-opacity=".11" stroke="#78C8FF" stroke-opacity=".45"/>
+<text y="251" fill="#78C8FF" font-size="28" font-weight="600">Fluent</text>
+</g>
+<g transform="translate(1041,18)">
+<rect x="-141" width="282" height="284" rx="18" fill="#132743" stroke="#304965" stroke-width="2"/>
+<circle cy="61" r="39" fill="#FFD16B" fill-opacity=".1"/>
+<g transform="translate(0 61)" fill="none" stroke="#FFD16B" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"><circle r="23"/><ellipse rx="10" ry="23"/><path d="M-22-7H22M-22 7H22"/></g>
+<text y="148" fill="#F2F7FF" font-size="40" font-weight="700">Arabic</text>
+<text y="192" fill="#BCD3EA" font-size="34" direction="rtl" lang="ar">العربية</text>
+<rect x="-80" y="218" width="160" height="47" rx="23.5" fill="#FFD16B" fill-opacity=".11" stroke="#FFD16B" stroke-opacity=".45"/>
+<text y="251" fill="#FFD16B" font-size="28" font-weight="600">Basic</text>
+</g>
+</g></svg>
