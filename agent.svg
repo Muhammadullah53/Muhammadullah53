@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>Copilot Studio request lookup with a custom connector</title>
+<rect width="1200" height="300" fill="#0B182E" rx="22"/>
+<g font-family="Segoe UI,Arial,Helvetica,sans-serif">
+<g transform="translate(24,22)">
+  <rect width="362" height="256" rx="17" fill="#132743" stroke="#2C4669" stroke-width="2"/>
+  <g transform="translate(54,53)" fill="none" stroke="#C6A6FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-21-16H21V11H-6L-16 21V11H-21Z M-11-4h22M-11 3h13"/></g>
+  <text x="96" y="62" fill="#C6A6FF" font-size="27" font-weight="600">Copilot Studio</text>
+  <text x="30" y="132" font-size="44" font-weight="bold" fill="#F1F7FF">Ask</text>
+  <text x="31" y="181" font-size="28" fill="#C8D9F3">Collect the<tspan x="31" dy="36">request ID.</tspan></text>
+</g>
+<g transform="translate(419,22)">
+  <rect width="362" height="256" rx="17" fill="#132743" stroke="#2C4669" stroke-width="2"/>
+  <g transform="translate(54,53)" fill="none" stroke="#69CFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M0-22L19-14V-3Q19 12 0 22Q-19 12-19-3V-14Z M-9-1l6 7L10-7"/></g>
+  <text x="96" y="62" fill="#69CFFF" font-size="27" font-weight="600">.NET API</text>
+  <text x="30" y="132" font-size="44" font-weight="bold" fill="#F1F7FF">Verify</text>
+  <text x="31" y="181" font-size="28" fill="#C8D9F3">Check access to<tspan x="31" dy="36">the request.</tspan></text>
+</g>
+<g transform="translate(814,22)">
+  <rect width="362" height="256" rx="17" fill="#132743" stroke="#2C4669" stroke-width="2"/>
+  <g transform="translate(54,53)" fill="none" stroke="#58E6CD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-20-14a20 8 0 1 0 40 0a20 8 0 1 0-40 0M-20-14V14a20 8 0 0 0 40 0V-14 M-20 0a20 8 0 0 0 40 0"/></g>
+  <text x="96" y="62" fill="#58E6CD" font-size="27" font-weight="600">Dataverse</text>
+  <text x="30" y="132" font-size="44" font-weight="bold" fill="#F1F7FF">Retrieve</text>
+  <text x="31" y="181" font-size="28" fill="#C8D9F3">Return the status<tspan x="31" dy="36">and next step.</tspan></text>
+</g>
+</g>
+<path d="M376 150h50l-12-12m12 12-12 12m357-12h50l-12-12m12 12-12 12" stroke-linecap="round" stroke-linejoin="round" stroke="#65E7D1" stroke-width="5" fill="none"/>
+</svg>
