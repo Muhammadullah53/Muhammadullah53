@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="452" viewBox="0 0 1200 452" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Ullah — SharePoint and Power Platform Solution Architect</title>
+<desc id="desc">Over six years of experience. Three Microsoft certifications earned. Four spoken languages.</desc>
+<defs>
+  <linearGradient id="base" x2="1" y2=".3"><stop stop-color="#091427"/><stop offset="1" stop-color="#10284A"/></linearGradient>
+  <radialGradient id="blue"><stop stop-color="#246BE2" stop-opacity=".55"/><stop offset="1" stop-color="#132A56" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tile" x2="1" y2="1"><stop stop-color="#235789"/><stop offset="1" stop-color="#102344"/></linearGradient>
+  <linearGradient id="cap" x2="1" y2="1"><stop stop-color="#8BFFEA"/><stop offset="1" stop-color="#19BFD0"/></linearGradient>
+  <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#90CFFF" opacity=".26"/></pattern>
+</defs>
+<rect width="1200" height="452" rx="26" fill="url(#base)"/>
+<ellipse cx="927" cy="162" rx="270" ry="178" fill="url(#blue)"/>
+<rect x="715" y="16" width="460" height="285" fill="url(#dots)"/>
+<g fill="none" stroke-width="2.4" stroke-linejoin="round">
+  <path d="M780 77h49l85 48m-144 103h65l93-54m196 56h-48l-69-40m113-113h-49l-95 53" stroke="#5EA4F4"/>
+  <path d="M720 150h52l46 27h54m261-28h-46l-34-20" stroke="#5CE7D5"/>
+  <g stroke="#65DCCD" fill="#0A2445">
+    <circle cx="720" cy="150" r="6"/><circle cx="1133" cy="149" r="6"/>
+    <circle cx="780" cy="77" r="6"/><circle cx="1120" cy="77" r="6"/>
+    <circle cx="770" cy="228" r="6"/><circle cx="1124" cy="230" r="6"/>
+  </g>
+  <g transform="translate(945 202)">
+    <path d="M-117 0l117-63 117 63v14L0 78l-117-64Z" fill="#163D89" stroke="#478AFA"/>
+    <path d="M-117 0L0-64 117 0 0 64Z" fill="url(#tile)" stroke="#6FA6FF"/>
+  </g>
+  <g transform="translate(945 153)">
+    <path d="M-117 0l117-63 117 63v14L0 78l-117-64Z" fill="#1B57CB" stroke="#5E96FC"/>
+    <path d="M-117 0L0-64 117 0 0 64Z" fill="#2868E9" stroke="#83BDFF"/>
+  </g>
+  <g transform="translate(945 102)">
+    <path d="M-117 0l117-63 117 63v14L0 78l-117-64Z" fill="#0894AB" stroke="#4FE1DA"/>
+    <path d="M-117 0L0-64 117 0 0 64Z" fill="url(#cap)" stroke="#90FFED"/>
+    <path d="M-50-2l50-27 50 27L0 26Z M-25 11L25-16M-25-16L25 11" stroke="#083D60" stroke-width="6"/>
+  </g>
+</g>
+<g font-family="Segoe UI,Arial,Helvetica,sans-serif" fill="#F5F9FF">
+  <g transform="translate(54 49)">
+    <rect width="40" height="9" y="0" rx="4.5" fill="#59EFDA"/>
+    <text x="55" y="12" font-size="20" letter-spacing="3" font-weight="700" fill="#79EADC">MICROSOFT 365</text>
+  </g>
+  <text x="50" y="152" font-size="76" font-weight="700" letter-spacing="-3">Muhammad Ullah</text>
+  <text x="54" y="213" font-size="37" font-weight="600">Solution Architect</text>
+  <text x="54" y="259" font-size="32" fill="#B5CFEE">SharePoint <tspan fill="#58E6CD"> / </tspan> Power Platform</text>
+  <path d="M53 309H1147M400 345v65m389-65v65" fill="none" stroke="#39506C" stroke-width="2"/>
+  <g font-weight="700" font-size="61" fill="#6EF2DC"><text x="53" y="399">6+</text><text x="443" y="399">3</text><text x="831" y="399">4</text></g>
+  <g font-size="25" fill="#DAE8FF"><text x="153" y="370">Years of<tspan x="153" dy="31">experience</tspan></text><text x="505" y="370">Microsoft<tspan x="505" dy="31">certifications earned</tspan></text><text x="893" y="370">Spoken<tspan x="893" dy="31">languages</tspan></text></g>
+</g>
+</svg>
