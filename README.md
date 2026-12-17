@@ -19,17 +19,11 @@ I use **Power Apps** and **Dataverse** for business records, **SharePoint** for 
 
 A procurement request can come back for revision more than once. Keeping only the latest status makes it hard to explain what happened. I would separate the current request from its decision history.
 
-```mermaid
-flowchart TD
-    A["Submit request in Power Apps"] --> B["Store request in Dataverse"]
-    B --> C{"Review in Power Automate"}
-    C -->|Changes requested| D["Log feedback and return to owner"]
-    D -->|Resubmit| B
-    C -->|Approved| E["Record approval and notify requester"]
-    C -->|Rejected| F["Record reason and notify requester"]
-```
+1. **Submit in Power Apps.** Save the request in Dataverse and assign a revision number.
+2. **Review in Power Automate.** Record the decision against that revision. If the reviewer requests changes, return their comments to the owner and start a new revision on resubmission.
+3. **Report in Power BI.** Show time spent in review separately from time spent revising the request.
 
-Each review would record the request ID, revision, reviewer, decision, comments and timestamp. Power BI could then show both total turnaround time and time spent waiting for revisions.
+The key design choice is to keep the same request ID across revisions. That way, a manager can count one purchase request accurately even if it took three rounds of review.
 
 ## Microsoft certifications earned in 2024
 
