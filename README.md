@@ -1,34 +1,101 @@
-# Muhammad Ullah
+![Muhammad Ullah — SharePoint and Power Platform Solution Architect. 6+ years of experience, 3 Microsoft certifications earned and 4 spoken languages.](./overview.svg)
 
-**SharePoint & Power Platform Solution Architect** · Pakistan
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-ullah-81b562195/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Muhammadullah53?tab=repositories"><strong>Repositories ↗</strong></a> &nbsp; · &nbsp;
+  <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
+  <a href="#architecture-example">Architecture</a> &nbsp; · &nbsp;
+  <a href="#microsoft-certifications">Credentials</a>
+</p>
 
-I build business applications for teams in banking, government and energy across Oman and the Gulf. For more than six years, I’ve worked on systems that help people track requests, review documents and decide what happens next.
-
-I use **Power Apps** and **Dataverse** for business records, **SharePoint** for documents and portals, and **Power Automate** for approvals. When a process needs a custom interface or integration, I work with **SPFx**, **React**, **TypeScript** and **.NET**.
+I build business applications for banks, government agencies and energy companies across Oman and the Gulf. My focus is on the handoffs between teams, from the first request to the final decision.
 
 ## Selected work
 
-| Area | What I built |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Banking applications**
+
+Built systems for loan requests, complaints and legal cases, with tools for tracking tasks and change requests.
+
+<code>Power Apps</code> <code>SharePoint</code>
+
+</td>
+<td width="50%" valign="top">
+
+**Portals and documents**
+
+Developed a public website for a tender board, internal portals and document libraries with role-based access.
+
+<code>SPFx</code> <code>React</code> <code>TypeScript</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Workflow automation**
+
+Built approval flows and notifications for business teams. Connected apps to Dataverse, Teams and SharePoint Online.
+
+<code>Power Automate</code> <code>Dataverse</code>
+
+</td>
+<td width="50%" valign="top">
+
+**Reporting and integration**
+
+Developed Power BI dashboards and connected SharePoint to business systems through Microsoft Graph and REST APIs.
+
+<code>Power BI</code> <code>.NET</code> <code>SQL Server</code>
+
+</td>
+</tr>
+</table>
+
+## Architecture example
+
+**How do you count one purchase request that goes through three reviews?**
+
+![Submit a request in Power Apps and store it in Dataverse. Record each review with Power Automate. Compare review and revision time in Power BI.](./approvals.svg)
+
+I’d keep one request ID and give each revision its own review record. That lets a dashboard count the purchase once and still show where the team spent time.
+
+<details>
+<summary><strong>Explore the data model and Power BI measures</strong></summary>
+
+| Table | One row per | Key fields |
+| --- | --- | --- |
+| Requests | Purchase request | RequestID, Owner, CreatedAt, Status |
+| Reviews | Review of a revision | ReviewID, RequestID, Revision, Reviewer, SubmittedAt, DecidedAt, Decision |
+
+A one-to-many relationship links each request to its reviews. Counting distinct request IDs in the reviews table keeps the result scoped to the reviews selected in the report.
+
+```dax
+Requests Reviewed =
+CALCULATE (
+    DISTINCTCOUNT ( Reviews[RequestID] ),
+    NOT ISBLANK ( Reviews[DecidedAt] )
+)
+```
+
+```dax
+Completed Reviews =
+COUNT ( Reviews[DecidedAt] )
+```
+
+For one request with three completed reviews, the measures return **1 request** and **3 reviews**. Time from submission to decision belongs to the reviewer. Time from a request for changes to resubmission belongs to the revision cycle.
+
+</details>
+
+## Microsoft certifications
+
+| Credential earned in 2024 | Level |
 | --- | --- |
-| Banking | Applications for managing loan requests, complaints and legal cases, plus tools for tracking tasks and change requests. |
-| Government | A public website and content management features for a tender board. |
-| Enterprise collaboration | SharePoint Online and on-premises portals, custom web parts, document libraries and approval workflows. |
-| Reporting and integration | Power BI dashboards and integrations connecting Microsoft 365 with business applications through Microsoft Graph, REST APIs and SQL Server. |
+| Power Platform Solution Architect | **Expert** |
+| Power Platform Developer | Associate |
+| Power BI Data Analyst | Associate |
 
-## An approval workflow I would design
-
-A procurement request can come back for revision more than once. Keeping only the latest status makes it hard to explain what happened. I would separate the current request from its decision history.
-
-1. **Submit in Power Apps.** Save the request in Dataverse and assign a revision number.
-2. **Review in Power Automate.** Record the decision against that revision. If the reviewer requests changes, return their comments to the owner and start a new revision on resubmission.
-3. **Report in Power BI.** Show time spent in review separately from time spent revising the request.
-
-The key design choice is to keep the same request ID across revisions. That way, a manager can count one purchase request accurately even if it took three rounds of review.
-
-## Microsoft certifications earned in 2024
-
-- Power Platform Solution Architect Expert
-- Power Platform Developer Associate
-- Power BI Data Analyst Associate
-
-[LinkedIn](https://www.linkedin.com/in/muhammad-ullah-81b562195/) · [Public repositories](https://github.com/Muhammadullah53?tab=repositories)
+**Languages** &nbsp; English, Pashto and Urdu (fluent) · Arabic (basic)
