@@ -131,14 +131,21 @@ An optional Azure OpenAI step could summarize long reviewer comments. The status
 
 ## Advanced tools
 
+![Technology stack grouped by Microsoft 365, Power Platform, data and analytics, AI and agents, development, and integration. Full list below.](./technologies.svg)
+
+<details>
+<summary><strong>View the full technology list</strong></summary>
+
 | Area | Tools and technologies |
 | --- | --- |
 | **SharePoint** | SharePoint Online, SharePoint Server 2013–2019, SPFx, React, TypeScript, Nintex |
 | **Business applications** | Power Apps (canvas and model-driven), Power Pages, Dataverse, Power Automate, Power BI |
 | **AI and agents** | Copilot Studio, Microsoft Copilot, Azure OpenAI, GPT integration |
 | **Development** | C#, .NET Core, ASP.NET MVC, JavaScript, SQL Server |
-| **Integration** | Microsoft Graph, REST APIs, custom connectors, Teams |
+| **Integration** | Microsoft Graph, REST APIs, custom connectors, Teams, Microsoft Lists |
 | **Delivery** | Power Platform application lifecycle management (ALM), SharePoint migration and administration |
+
+</details>
 
 ## Microsoft certifications
 
