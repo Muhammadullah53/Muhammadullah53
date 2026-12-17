@@ -149,10 +149,17 @@ An optional Azure OpenAI step could summarize long reviewer comments. The status
 
 ## Microsoft certifications
 
+![Microsoft certifications earned in 2024: Power Platform Solution Architect Expert, Power Platform Developer Associate, and Power BI Data Analyst Associate.](./certifications.svg)
+
+<details>
+<summary><strong>View certification details</strong></summary>
+
 | Credential earned in 2024 | Level |
 | --- | --- |
 | Power Platform Solution Architect | **Expert** |
 | Power Platform Developer | Associate |
 | Power BI Data Analyst | Associate |
+
+</details>
 
 **Languages** &nbsp; English, Pashto and Urdu (fluent) · Arabic (basic)
