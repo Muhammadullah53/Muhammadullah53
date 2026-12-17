@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="508" viewBox="0 0 1200 508" role="img" aria-labelledby="title">
+<title id="title">Microsoft certifications earned in 2024: Power Platform Solution Architect Expert, Power Platform Developer Associate, Power BI Data Analyst Associate</title>
+<defs>
+  <pattern id="dots" patternUnits="userSpaceOnUse" width="17" height="17"><circle cx="8" cy="8" r="1.2" fill="#A3C4F9" opacity=".2"/></pattern>
+  <linearGradient id="edge0" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#64EAD5"/><stop offset="1" stop-color="#087C87"/></linearGradient>
+  <radialGradient id="glow0"><stop stop-color="#64EAD5" stop-opacity=".25"/><stop offset="1" stop-color="#64EAD5" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge1" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#C6A6FF"/><stop offset="1" stop-color="#7541C7"/></linearGradient>
+  <radialGradient id="glow1"><stop stop-color="#C6A6FF" stop-opacity=".25"/><stop offset="1" stop-color="#C6A6FF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge2" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#FFD36C"/><stop offset="1" stop-color="#B67511"/></linearGradient>
+  <radialGradient id="glow2"><stop stop-color="#FFD36C" stop-opacity=".25"/><stop offset="1" stop-color="#FFD36C" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="508" rx="24" fill="#0B182E"/>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<g transform="translate(207,18)">
+  <rect x="-189" width="378" height="472" rx="18" fill="#132743" stroke="#2C4563" stroke-width="2"/>
+  <text y="47" fill="#D9E7FB" font-size="25" font-weight="600">Microsoft Certified</text>
+  <rect x="-164" y="73" width="328" height="164" fill="url(#dots)"/>
+  <ellipse cy="157" rx="167" ry="121" fill="url(#glow0)"/>
+  <g transform="translate(0 153)">
+    <path d="M-56 38 -78 105 -44 94 -20 115 -2 60 M56 38 78 105 44 94 20 115 2 60" fill="#087C87" stroke="#64EAD5" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0-88 76-44V44L0 88-76 44V-44Z" fill="url(#edge0)" stroke="#64EAD5" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0-77 66-38V38L0 77-66 38V-38Z" fill="#0B1B35"/>
+    <path d="M0-68 58-33V33L0 68-58 33V-33Z" fill="#64EAD5" fill-opacity=".09" stroke="#64EAD5" stroke-opacity=".48" stroke-width="1.5"/>
+    <g fill="#64EAD5" stroke="#64EAD5" stroke-linecap="round" stroke-linejoin="round"><path d="M-42-17 0-39 42-17 0 5Z M-42 1 0 23 42 1 M-42 19 0 41 42 19" stroke-width="7" fill="none"/></g>
+  </g>
+  <text y="307" font-size="29" font-weight="500" fill="#CBDAF4">Power Platform</text>
+  <text y="346" font-size="34" font-weight="700" fill="#F4F9FF">Solution Architect</text>
+  <path d="M-161 373H161" stroke="#35516D" stroke-width="2"/>
+  <rect x="-167" y="397" width="147" height="48" rx="24" fill="#64EAD5" fill-opacity=".12" stroke="#64EAD5" stroke-opacity=".45"/>
+  <text x="-93" y="429" font-weight="700" font-size="24" fill="#64EAD5">Expert</text>
+  <text x="78" y="429" fill="#CFDFF7" font-size="24">Earned 2024</text>
+</g>
+<g transform="translate(600,18)">
+  <rect x="-189" width="378" height="472" rx="18" fill="#132743" stroke="#2C4563" stroke-width="2"/>
+  <text y="47" fill="#D9E7FB" font-size="25" font-weight="600">Microsoft Certified</text>
+  <rect x="-164" y="73" width="328" height="164" fill="url(#dots)"/>
+  <ellipse cy="157" rx="167" ry="121" fill="url(#glow1)"/>
+  <g transform="translate(0 153)">
+    <path d="M-56 38 -78 105 -44 94 -20 115 -2 60 M56 38 78 105 44 94 20 115 2 60" fill="#7541C7" stroke="#C6A6FF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0-88 76-44V44L0 88-76 44V-44Z" fill="url(#edge1)" stroke="#C6A6FF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0-77 66-38V38L0 77-66 38V-38Z" fill="#0B1B35"/>
+    <path d="M0-68 58-33V33L0 68-58 33V-33Z" fill="#C6A6FF" fill-opacity=".09" stroke="#C6A6FF" stroke-opacity=".48" stroke-width="1.5"/>
+    <g fill="#C6A6FF" stroke="#C6A6FF" stroke-linecap="round" stroke-linejoin="round"><path d="M-22-21-43 0-22 21 M22-21 43 0 22 21 M9-35-9 35" fill="none" stroke-width="8"/></g>
+  </g>
+  <text y="307" font-size="29" font-weight="500" fill="#CBDAF4">Power Platform</text>
+  <text y="346" font-size="34" font-weight="700" fill="#F4F9FF">Developer</text>
+  <path d="M-161 373H161" stroke="#35516D" stroke-width="2"/>
+  <rect x="-167" y="397" width="147" height="48" rx="24" fill="#C6A6FF" fill-opacity=".12" stroke="#C6A6FF" stroke-opacity=".45"/>
+  <text x="-93" y="429" font-weight="700" font-size="24" fill="#C6A6FF">Associate</text>
+  <text x="78" y="429" fill="#CFDFF7" font-size="24">Earned 2024</text>
+</g>
+<g transform="translate(993,18)">
+  <rect x="-189" width="378" height="472" rx="18" fill="#132743" stroke="#2C4563" stroke-width="2"/>
+  <text y="47" fill="#D9E7FB" font-size="25" font-weight="600">Microsoft Certified</text>
+  <rect x="-164" y="73" width="328" height="164" fill="url(#dots)"/>
+  <ellipse cy="157" rx="167" ry="121" fill="url(#glow2)"/>
+  <g transform="translate(0 153)">
+    <path d="M-56 38 -78 105 -44 94 -20 115 -2 60 M56 38 78 105 44 94 20 115 2 60" fill="#B67511" stroke="#FFD36C" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0-88 76-44V44L0 88-76 44V-44Z" fill="url(#edge2)" stroke="#FFD36C" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0-77 66-38V38L0 77-66 38V-38Z" fill="#0B1B35"/>
+    <path d="M0-68 58-33V33L0 68-58 33V-33Z" fill="#FFD36C" fill-opacity=".09" stroke="#FFD36C" stroke-opacity=".48" stroke-width="1.5"/>
+    <g fill="#FFD36C" stroke="#FFD36C" stroke-linecap="round" stroke-linejoin="round"><rect x="-39" y="1" width="20" height="34" rx="5"/><rect x="-10" y="-18" width="20" height="53" rx="5"/><rect x="19" y="-38" width="20" height="73" rx="5"/></g>
+  </g>
+  <text y="307" font-size="29" font-weight="500" fill="#CBDAF4">Power BI</text>
+  <text y="346" font-size="34" font-weight="700" fill="#F4F9FF">Data Analyst</text>
+  <path d="M-161 373H161" stroke="#35516D" stroke-width="2"/>
+  <rect x="-167" y="397" width="147" height="48" rx="24" fill="#FFD36C" fill-opacity=".12" stroke="#FFD36C" stroke-opacity=".45"/>
+  <text x="-93" y="429" font-weight="700" font-size="24" fill="#FFD36C">Associate</text>
+  <text x="78" y="429" fill="#CFDFF7" font-size="24">Earned 2024</text>
+</g>
+</g>
+</svg>
