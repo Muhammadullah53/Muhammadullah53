@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="222" viewBox="0 0 1200 222">
+<title>A draft changes during review</title>
+<rect width="1200" height="222" rx="22" fill="#0B182E"/>
+<rect x="2" y="2" width="1196" height="218" rx="21" fill="none" stroke="#29435F" stroke-width="2"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="26" y="25" width="76" height="76" rx="18" fill="#BCACFF" fill-opacity=".12"/>
+<g transform="translate(64,63)" fill="none" stroke="#BCACFF" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-22-22H1L12-11V-5M-22-22V19H-10M0-22V-10H12M-14-4H-6"/><circle cx="10" cy="10" r="13"/><path d="M4 10l4 4 8-9"/></g>
+<text x="126" y="76" font-size="38" font-weight="700" fill="#F2F7FF">A draft changes during review</text>
+<text x="1163" y="73" text-anchor="end" font-size="23" font-weight="700" letter-spacing="2" fill="#BCACFF">VERSION CONTROL</text>
+<g transform="translate(26,116)">
+<rect width="372" height="82" rx="14" fill="#142C49"/>
+<text x="20" y="30" font-size="20" font-weight="600" letter-spacing="1.6" fill="#BCACFF">READERS SEE</text>
+<text x="20" y="65" font-size="29" font-weight="600" fill="#EFF6FF">Version 2.0</text>
+</g>
+<g transform="translate(414,116)">
+<rect width="372" height="82" rx="14" fill="#142C49"/>
+<text x="20" y="30" font-size="20" font-weight="600" letter-spacing="1.6" fill="#BCACFF">SENT FOR REVIEW</text>
+<text x="20" y="65" font-size="29" font-weight="600" fill="#EFF6FF">Draft 2.1</text>
+</g>
+<g transform="translate(802,116)">
+<rect width="372" height="82" rx="14" fill="#142C49"/>
+<text x="20" y="30" font-size="20" font-weight="600" letter-spacing="1.6" fill="#BCACFF">LATEST EDIT</text>
+<text x="20" y="65" font-size="29" font-weight="600" fill="#EFF6FF">Draft 2.2</text>
+</g>
+</g>
+</svg>
