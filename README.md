@@ -304,4 +304,4 @@ Consider a SharePoint Server workflow moving from Nintex to Power Automate. The 
 
 ## Languages
 
-![English, Pashto and Urdu — fluent. Arabic — basic.](./languages.svg)
+![English, Pashto and Urdu — fluent. Arabic — basic.](./languages.svg?v=2)
