@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="222" viewBox="0 0 1200 222">
+<title>Complaint escalation</title>
+<rect width="1200" height="222" rx="22" fill="#0B182E"/>
+<rect x="2" y="2" width="1196" height="218" rx="21" fill="none" stroke="#29435F" stroke-width="2"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="26" y="25" width="76" height="76" rx="18" fill="#5FE5CF" fill-opacity=".12"/>
+<g transform="translate(64,63)" fill="none" stroke="#5FE5CF" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"><rect x="-23" y="-15" width="46" height="34" rx="5"/><path d="M-10-15V-22H10V-15M-23-3Q0 8 23-3M0 0V7"/></g>
+<text x="126" y="76" font-size="38" font-weight="700" fill="#F2F7FF">Complaint escalation</text>
+<text x="1163" y="73" text-anchor="end" font-size="23" font-weight="700" letter-spacing="2" fill="#5FE5CF">SAMPLE CASE  /  C-104</text>
+<g transform="translate(26,116)">
+<rect width="372" height="82" rx="14" fill="#142C49"/>
+<text x="20" y="30" font-size="20" font-weight="600" letter-spacing="1.6" fill="#5FE5CF">RECEIVED</text>
+<text x="20" y="65" font-size="29" font-weight="600" fill="#EFF6FF">09:00 · Monday</text>
+</g>
+<g transform="translate(414,116)">
+<rect width="372" height="82" rx="14" fill="#142C49"/>
+<text x="20" y="30" font-size="20" font-weight="600" letter-spacing="1.6" fill="#5FE5CF">REASSIGNED</text>
+<text x="20" y="65" font-size="29" font-weight="600" fill="#EFF6FF">15:00 · Monday</text>
+</g>
+<g transform="translate(802,116)">
+<rect width="372" height="82" rx="14" fill="#142C49"/>
+<text x="20" y="30" font-size="20" font-weight="600" letter-spacing="1.6" fill="#5FE5CF">DUE</text>
+<text x="20" y="65" font-size="29" font-weight="600" fill="#EFF6FF">09:00 · Tuesday</text>
+</g>
+</g>
+</svg>
